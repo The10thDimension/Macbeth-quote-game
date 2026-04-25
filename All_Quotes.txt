@@ -1,0 +1,18 @@
+[
+
+"fair is foul, and foul is fair",
+"is this a dagger which I see before me",
+"unsex me here","out, damned spot! out, i say!",
+"Double, double toil and trouble: Fire burn, and cauldron bubble.",
+"Stars, hide your fires; Let not light see my black and deep desires.",
+"Will all great Neptune’s ocean wash this blood Clean from my hand?",
+"Life’s but a walking shadow... Signifying nothing.",
+"Look like the innocent flower, But be the serpent under’t.",
+"All the perfumes of Arabia will not sweeten this little hand.",
+"If you can look into the seeds of time, And say which grain will grow and which will not.",
+"There’s daggers in men’s smiles.",
+"Macbeth shall never vanquished be until Great Birnam wood to high Dunsinane Hill Shall come against him.",
+"Macduff was from his mother's womb Untimely ripped",
+"Lay on, Macduff, And damned be him that first cries, 'Hold, enough!'"
+
+]
