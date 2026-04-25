@@ -5,7 +5,7 @@
 #capitailzation should be irelevant
 #later i will sort by domain
 
-with open(All_Quotes.txt,r) as file:
+with open("All_Quotes.txt",r) as file:
 	Macbeth_Quotes = file.read()
 
 Completed_Quotes = []
